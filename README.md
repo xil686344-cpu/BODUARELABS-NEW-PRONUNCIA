@@ -4,6 +4,8 @@
 
 ![Pronuncia: listen, repeat, fix the red words](docs/screenshot-pronuncia-en.png)
 
+![Pronuncia demo: listen, repeat, word diff, stars — step by step](docs/demo-pronuncia-en.gif)
+
 Web app, your **local pronunciation coach**: tricky words and tongue twisters in English, Spanish, French and German — hear the model, repeat into the mic, missed words light up red, earn stars. Add your own words in any language. All data stays on your device. Runs on **Mac, PC, iOS and Android**. ★ BoduareLabs ©.
 
 ## Features
