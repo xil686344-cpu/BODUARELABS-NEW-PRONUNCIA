@@ -4,6 +4,8 @@
 
 ![Pronuncia : écoute, répète, corrige les mots rouges](docs/screenshot-pronuncia-fr.png)
 
+![Démo Pronuncia : écoute, répète, diff mots, étoiles — pas à pas](docs/demo-pronuncia-fr.gif)
+
 Web app, votre **correcteur de prononciation local** : mots piégés et virelangues en anglais, espagnol, français et allemand — écoutez le modèle, répétez au micro, les mots manqués s’allument en rouge, décrochez des étoiles. Ajoutez vos mots dans toute langue. Toutes les données restent sur votre appareil. Fonctionne sur **Mac, PC, iOS et Android**. ★ BoduareLabs ©.
 
 ## Fonctionnalités
