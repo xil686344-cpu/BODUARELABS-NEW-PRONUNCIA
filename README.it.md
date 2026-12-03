@@ -4,6 +4,8 @@
 
 ![Pronuncia: ascolta, ripeti, correggi le parole rosse](docs/screenshot-pronuncia-it.png)
 
+![Demo Pronuncia: ascolta, ripeti, diff parole, stelle — passo passo](docs/demo-pronuncia-it.gif)
+
 Web app, il tuo **correttore di pronuncia locale**: parole difficili e scioglilingua in inglese, spagnolo, francese e tedesco — ascolta il modello, ripeti nel microfono, le parole mancate si accendono in rosso, guadagna stelle. Aggiungi le tue parole in qualsiasi lingua. Tutti i dati restano sul tuo dispositivo. Gira su **Mac, PC, iOS e Android**. ★ BoduareLabs ©.
 
 ## Funzioni
