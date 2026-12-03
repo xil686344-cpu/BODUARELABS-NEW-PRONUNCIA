@@ -4,6 +4,8 @@
 
 ![Pronuncia: anhören, nachsprechen, rote Wörter fixen](docs/screenshot-pronuncia-de.png)
 
+![Pronuncia-Demo: anhören, nachsprechen, Wort-Diff, Sterne — Schritt für Schritt](docs/demo-pronuncia-de.gif)
+
 Web-App, dein **lokaler Aussprache-Trainer**: schwere Wörter und Zungenbrecher in Englisch, Spanisch, Französisch und Deutsch — Vorbild anhören, ins Mikro nachsprechen, verfehlte Wörter leuchten rot, Sterne verdienen. Füge eigene Wörter in jeder Sprache hinzu. Alle Daten bleiben auf deinem Gerät. Läuft auf **Mac, PC, iOS und Android**. ★ BoduareLabs ©.
 
 ## Funktionen
