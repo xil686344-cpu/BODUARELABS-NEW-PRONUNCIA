@@ -1,0 +1,15 @@
+{
+  "name": "★ Pronuncia",
+  "short_name": "Pronuncia",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#E11D48",
+  "theme_color": "#E11D48",
+  "icons": [
+   {
+    "src": "icon.svg",
+    "sizes": "any",
+    "type": "image/svg+xml"
+   }
+  ]
+}
