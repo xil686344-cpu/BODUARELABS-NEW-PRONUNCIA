@@ -4,6 +4,8 @@
 
 ![Pronuncia: escucha, repite, corrige las rojas](docs/screenshot-pronuncia-es.png)
 
+![Demo Pronuncia: escucha, repite, diff palabras, estrellas — paso a paso](docs/demo-pronuncia-es.gif)
+
 Web app, tu **corrector de pronunciación local**: palabras difíciles y trabalenguas en inglés, español, francés y alemán — escucha el modelo, repite al micrófono, las palabras falladas se encienden en rojo, gana estrellas. Añade tus palabras en cualquier idioma. Todos los datos quedan en tu dispositivo. Funciona en **Mac, PC, iOS y Android**. ★ BoduareLabs ©.
 
 ## Funciones
